@@ -4,7 +4,7 @@
 
 [2.自定义消息列表](https://github.com/easemob/easemob-uikit-ios/wiki/自定义消息列表)
 
-[3.自定义通讯录](https://github.com/easemob/easemob-uikit-ios/wiki/自定义通讯录)
+[3.自定义通讯录](https://github.com/easemob/easemob-uikit-ios/wiki/自定义联系人列表)
 
 [4.自定义联系人详情](https://github.com/easemob/easemob-uikit-ios/wiki/自定义联系人详情页面)
 
