@@ -9,3 +9,5 @@
 [4.自定义联系人详情](https://github.com/easemob/easemob-uikit-ios/wiki/自定义联系人详情页面)
 
 [5.自定义群详情](https://github.com/easemob/easemob-uikit-ios/wiki/自定义群详情页面)
+
+[6.主题相关](https://github.com/easemob/easemob-uikit-ios/wiki/主题相关)
